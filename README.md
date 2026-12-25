@@ -5,6 +5,14 @@
 
 ---
 
+## Demo
+
+<img src="docs/demo.gif" width="320" alt="ClinicCare running on Android: adding a patient, booking an appointment, recording a treatment and viewing treatment history">
+
+*Recorded in the app at double speed. All patients and doctors shown are made up.*
+
+---
+
 ## Features
 
 - **Patient Management**  
