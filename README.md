@@ -24,14 +24,8 @@
 - **Medical Records**  
   Secure storage of consultation notes, prescriptions, diagnosis details, and treatment plans.
 
-- **Billing & Invoicing**  
-  Simple invoice generation and payment tracking for patient visits and procedures.
-
 - **Notifications**  
   In-app alerts and reminders for appointments, follow-ups, and clinic events.
-
-- **User Roles & Access**  
-  Support for multiple user roles (admins, doctors, receptionists) with customizable permissions.
 
 - **Data Security**  
   All patient and clinic data are handled securely following standard healthcare data protection guidelines.
@@ -68,9 +62,6 @@
 
 - **Record Treatments:**  
   Log diagnosis and treatments per patient visit.
-
-- **Generate Invoices:**  
-  Utilize Billing section after visits to create and manage invoices.
 
 ---
 
